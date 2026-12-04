@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service | FuMa Dev</title>
+<meta name="description" content="Aio Camera Application Terms of Service. The agreement governing all features and services provided through the App.">
+<style>
+:root {
+    --bg: #fffaf2;
+    --surface: rgba(255, 255, 255, 0.72);
+    --surface-strong: #ffffff;
+    --text: #132238;
+    --muted: #55657e;
+    --line: rgba(19, 34, 56, 0.1);
+    --navy: #163b8c;
+    --teal: #1da2c8;
+    --orange: #f58a24;
+    --gold: #f2c14e;
+    --shadow: 0 24px 70px rgba(22, 59, 140, 0.16);
+    --radius: 24px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at top left, rgba(29, 162, 200, 0.2), transparent 34%),
+        radial-gradient(circle at 90% 10%, rgba(245, 138, 36, 0.22), transparent 28%),
+        linear-gradient(180deg, #fef7ed 0%, #f4fbff 55%, #fffaf2 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+.page-shell {
+    width: min(1180px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(16px);
+    background: rgba(255, 250, 242, 0.76);
+    border-bottom: 1px solid rgba(19, 34, 56, 0.06);
+}
+
+.nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 82px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(29, 162, 200, 0.18);
+}
+
+.brand-copy strong {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.12rem;
+    letter-spacing: 0.02em;
+}
+
+.brand-copy span {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+    transition: color 0.25s ease, transform 0.25s ease;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: var(--teal);
+    transform: translateY(-1px);
+}
+
+.nav-links a.is-active {
+    color: var(--teal);
+    font-weight: 600;
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 2px;
+}
+
+.nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--navy), var(--teal));
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.95rem;
+    box-shadow: 0 14px 30px rgba(22, 59, 140, 0.22);
+}
+
+main {
+    padding: 40px 0 72px;
+}
+
+.legal-card {
+    background: var(--surface-strong);
+    width: min(880px, 100%);
+    margin: 0 auto;
+    border-radius: 28px;
+    padding: 44px 48px;
+    box-shadow: 0 24px 70px rgba(19, 34, 56, 0.14);
+    border: 1px solid rgba(19, 34, 56, 0.1);
+}
+
+.legal-article h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--navy);
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+
+.legal-article h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--navy);
+    margin-top: 24px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 6px;
+}
+
+.legal-article h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--navy);
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-size: 1.08rem;
+}
+
+.legal-article p, .legal-article ul, .legal-article ol {
+    margin-bottom: 12px;
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 0.96rem;
+}
+
+.legal-article ul, .legal-article ol {
+    padding-left: 20px;
+}
+
+.legal-article li {
+    margin-bottom: 6px;
+}
+
+.legal-article .effective-date {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.legal-article .field-block {
+    margin-bottom: 14px;
+}
+
+.legal-article .field-block strong {
+    color: var(--navy);
+}
+
+.legal-nav {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+}
+
+.legal-nav a {
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.legal-nav a:hover {
+    color: var(--teal);
+}
+
+.site-footer {
+    padding: 28px 0 18px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+    .nav-wrap {
+        min-height: 64px;
+    }
+
+    .brand img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .brand-copy span {
+        display: none;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 0.88rem;
+    }
+
+    .nav-cta {
+        min-height: 38px;
+        padding: 0 14px;
+        font-size: 0.85rem;
+    }
+
+    .legal-card {
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+    <div class="page-shell nav-wrap">
+        <a class="brand" href="/">
+            <img src="/logo.png" alt="Timestamp Camera logo">
+            <div class="brand-copy">
+                <strong>FuMa Dev</strong>
+                <span>Mobile utility apps for everyday records</span>
+            </div>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+            <a href="/#about">About Us</a>
+            <a href="/#apps">Our Apps</a>
+            <a href="/Policy">Privacy Policy</a>
+            <a href="/Terms" class="is-active">Terms of Service</a>
+            <a href="/#contact" class="nav-cta">Contact Us</a>
+        </nav>
+    </div>
+</header>
+
+<main class="page-shell">
+    <div class="legal-nav">
+        <a href="/">&larr; Back to Home</a>
+        <span style="color: var(--muted);">&middot;</span>
+        <a href="/Policy">Privacy Policy &rarr;</a>
+    </div>
+    <div class="legal-card">
+        <article class="legal-article">
+            <h1>Aio Camera Application Terms of Service</h1>
+            <span class="effective-date">Last Updated: Jan 2025</span>
+            <p>Thank you for choosing Aio Camera (referred to as "the App"). By accessing or using the App, you agree to be bound by these Terms of Service ("Agreement"). Please read this document carefully. The Agreement governs all features and services provided through the App. If you do not accept these terms, immediately discontinue use of the App.</p>
+
+            <h2>1. Definitions</h2>
+            <ol>
+                <li><strong>App:</strong> The "Aio Camera" software and its associated functionalities.</li>
+                <li><strong>User:</strong> Any individual or entity that installs, accesses, or interacts with the App.</li>
+                <li><strong>Services:</strong> Features including but not limited to photo/video capture, automated geolocation/time stamping, music integration, and editing tools.</li>
+            </ol>
+
+            <h2>2. License Grant</h2>
+            <ol>
+                <li>Subject to compliance with this Agreement, Aio grants you a limited, revocable, non-exclusive, non-transferable license to use the App for personal, non-commercial purposes.</li>
+                <li>Reverse engineering, redistribution, sublicensing, or commercial exploitation of the App or its components is strictly prohibited without prior written consent from Aio.</li>
+            </ol>
+
+            <h2>3. Acceptable Use</h2>
+            <p>You agree NOT to:</p>
+            <ul>
+                <li>Engage in unlawful activities or violate third-party rights.</li>
+                <li>Disseminate hate speech, defamatory content, or discriminatory material.</li>
+                <li>Infringe intellectual property rights (e.g., unauthorized use of copyrighted content).</li>
+                <li>Disrupt the App&rsquo;s functionality or other users&rsquo; experience.</li>
+            </ul>
+
+            <h2>4. User-Generated Content</h2>
+            <p>You retain ownership of content created through the App but warrant that you possess all necessary rights, licenses, and permissions for such content. Aio disclaims liability for user-generated content.</p>
+
+            <h2>5. Intellectual Property</h2>
+            <p>All App components&mdash;software code, interfaces, trademarks, audio/visual assets, and documentation&mdash;are owned by Aio or its licensors and protected under copyright and intellectual property laws. Unauthorized reproduction, modification, or distribution is expressly forbidden.</p>
+
+            <h2>6. Disclaimers</h2>
+            <ol>
+                <li>The App is provided "AS IS" without warranties of accuracy, reliability, or fitness for a specific purpose.</li>
+                <li>Aio shall not be liable for indirect, incidental, or consequential damages arising from App usage, including data loss or service interruptions.</li>
+            </ol>
+
+            <h2>7. Service Modifications</h2>
+            <p>Aio reserves the right to suspend, terminate, or modify the App&rsquo;s services at any time without prior notice.</p>
+
+            <h2>8. Dispute Resolution</h2>
+            <p>All disputes related to this Agreement shall be resolved through binding arbitration administered under the laws of Mainland China. Class-action lawsuits and jury trials are expressly waived.</p>
+
+            <h2>9. Privacy</h2>
+            <p>Data collection and processing practices are detailed in our separate Privacy Policy, accessible within the App.</p>
+
+            <h2>10. Governing Law</h2>
+            <p>This Agreement is governed by and construed under the laws of Mainland China.</p>
+
+            <h2>11. Entire Agreement</h2>
+            <p>This document, combined with the Privacy Policy, constitutes the complete understanding between you and Aio, superseding all prior agreements.</p>
+
+            <h2>Key Provisions</h2>
+            <ul>
+                <li><strong>Restricted Use:</strong> The App is intended for personal, non-commercial entertainment only.</li>
+                <li><strong>Minor Users:</strong> Minors must obtain parental/guardian consent before use.</li>
+                <li><strong>Updates:</strong> Continued use after policy revisions constitutes acceptance of updated terms.</li>
+                <li><strong>Mandatory Arbitration:</strong> Users relinquish the right to pursue litigation in court.</li>
+            </ul>
+
+            <h2>Core Features</h2>
+            <ul>
+                <li>Capture photos/videos with metadata stamps</li>
+                <li>Customizable watermark and geotag integration</li>
+                <li>Multi-layer editing tools and music synchronization</li>
+                <li>Real-time filters and effects</li>
+            </ul>
+
+            <h2>Policy Updates</h2>
+            <p>Aio may amend these Terms periodically. Revised versions become effective immediately upon posting.</p>
+
+            <h2>Contact</h2>
+            <p>For inquiries, contact us at: <strong>joyce@fumadev.com</strong></p>
+        </article>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="page-shell">&copy; 2026 Shanghai Fuma Technology Co., Ltd.</div>
+</footer>
+</body>
+</html>
